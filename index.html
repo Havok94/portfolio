@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porfolio</title>
+    <link rel="stylesheet" href="css/estilos.css?v=2" />
+    <link rel="manifest" href="./manifest.json" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="encabezado">
+        <button
+          class="menu-toggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Botón para cambiar entre modo claro y modo oscuro. -->
+        <button
+          class="tema-toggle"
+          aria-label="Activar modo oscuro"
+          aria-pressed="false"
+        >
+          <!-- El icono comienza mostrando una luna. -->
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <a class="nombre" href="#inicio">Javier <span>Acosta</span></a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#seccion2">Sobre mí</a></li>
+          <li><a href="#seccion3">Tecnologías</a></li>
+          <li><a href="#seccion4">Proyectos</a></li>
+          <li><a href="#seccion5">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-imagen">
+        <img src="img/Foto 4x4.png" alt="Foto de perfil" />
+        <div class="redes">
+          <a href="#">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-texto">
+        <div class="detalle-titulo">DESARROLLADOR · DOCENTE</div>
+        <h2 class="titulo-nombre" id="seccion2">
+          Hola, soy <span>Javier Acosta</span>
+        </h2>
+        <h3 class="subtitulo-hero">Desarrollador y Docente de Informática</h3>
+
+        <p>
+          Soy Técnico Superior en Análisis de Sistemas y docente de informática.
+          Mi experiencia combina el desarrollo de software, el soporte técnico y
+          la formación de estudiantes en distintos niveles educativos. Durante
+          mi recorrido profesional he trabajado con programación en C, C++,
+          Python y tecnologías web, explorando constantemente nuevas
+          herramientas y metodologías para construir soluciones prácticas y
+          mejorar mis habilidades técnicas. Actualmente me encuentro
+          profundizando en el desarrollo de aplicaciones web y móviles, con
+          especial interés en las Progressive Web Apps (PWA). Creo firmemente en
+          el aprendizaje continuo, la colaboración y el uso de la tecnología
+          como herramienta para transformar realidades y generar nuevas
+          oportunidades.
+        </p>
+      </div>
+    </section>
+    <!-- ==========================
+        SECCIÓN TECNOLOGIAS
+    ========================== -->
+    <section class="tecnologias">
+      <!-- Título de la sección -->
+      <h2 id="seccion3">Tecnologías</h2>
+      <p class="seccion-intro">
+        Herramientas y lenguajes con los que trabajo y sigo aprendiendo.
+      </p>
+
+      <!-- Contenedor general de las tarjetas -->
+      <div class="grid-tecnologias">
+        <!-- Tarjeta 1 -->
+        <div class="card-tecnologia">
+          <h3>Lenguajes</h3>
+
+          <div class="tec-iconos">
+            <div class="tecnologia">
+              <i class="devicon-c-plain colored"></i>
+              <span>C</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-cplusplus-plain colored"></i>
+              <span>C++</span>
+            </div>
+            <div class="tecnologia">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+              />
+              <span>Python</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-javascript-plain colored"></i>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="card-tecnologia">
+          <h3>Desarrollo Web</h3>
+
+          <div class="tec-iconos">
+            <div class="tecnologia">
+              <i class="devicon-html5-plain colored"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-css3-plain colored"></i>
+              <span>CSS3</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="card-tecnologia">
+          <h3>Bases de Datos</h3>
+
+          <div class="tec-iconos">
+            <div class="tecnologia">
+              <i class="devicon-mysql-plain colored"></i>
+              <span>MySQL</span>
+            </div>
+            <div class="tecnologia">
+              <img src="img/access-svgrepo-com.svg" alt="Microsoft Access" />
+              <span>Microsoft Access</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="card-tecnologia">
+          <h3>Herramientas</h3>
+
+          <div class="tec-iconos">
+            <div class="tecnologia">
+              <i class="devicon-vscode-plain colored"></i>
+              <span>Visual Studio Code</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-git-plain colored"></i>
+              <span>Git</span>
+            </div>
+            <div class="tecnologia">
+              <i class="devicon-github-original colored"></i>
+              <span>GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="card-tecnologia">
+          <h3>Actualmente Profundizando</h3>
+
+          <div class="tec-iconos">
+            <div class="tecnologia">
+              <img src="img/pwa-svgrepo-com.svg" alt="Progressive Web App" />
+              <span>Aplicaciones Web Progresivas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==========================
+        SECCIÓN PROYECTOS
+    ========================== -->
+    <section class="proyectos">
+      <h2 id="seccion4">Proyectos</h2>
+      <p class="seccion-intro">
+        Algunos de los proyectos trabajados con alumnos.
+      </p>
+
+      <!-- Proyecto 1 -->
+
+      <article class="proyecto">
+        <div class="proyecto-header">
+          <h3>Sistema de Gestión Institucional</h3>
+
+          <div class="proyecto-links">
+            <a href="#">Privado</a>
+          </div>
+        </div>
+
+        <div class="proyecto-contenido">
+          <!-- Información -->
+
+          <div class="proyecto-info">
+            <div class="proyecto-tecnologias">
+              <img src="img/access-svgrepo-com.svg" alt="Microsoft Access" />
+
+              <img src="img/VB.NET_Logo.webp" alt="Microsoft Access" />
+            </div>
+
+            <p>
+              Sistema de Información Institucional desarrollado para centralizar
+              y organizar la gestión administrativa y académica de una
+              institución de educación superior. El proyecto contempla el diseño
+              y modelado de una base de datos relacional, junto con el
+              desarrollo de interfaces que facilitan el acceso, la consulta y la
+              administración de la información institucional.
+            </p>
+          </div>
+
+          <!-- Captura principal -->
+
+          <div class="proyecto-demo">
+            <img
+              src="img/projects/sii_menu_ppal.png"
+              alt="Menu principal del sistema"
+            />
+          </div>
+        </div>
+
+        <!-- Galería -->
+
+        <div class="proyecto-galeria">
+          <img
+            class="captura"
+            src="img/projects/sii_seg_academico_carrera.png"
+            alt="Seguimiento académico"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/sii_correlatividades_abm.png"
+            alt="Correlatividades"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/sii_seg_academico_ficha_curricular.png"
+            alt="Ficha curricular de alumno"
+          />
+        </div>
+      </article>
+
+      <!-- Proyecto 2 -->
+
+      <article class="proyecto">
+        <div class="proyecto-header">
+          <h3>TiltBall</h3>
+
+          <div class="proyecto-links">
+            <a href="#">GitHub</a>
+
+            <a
+              href="https://kevinperalta15000.github.io/JUEGO/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Sitio web</a
+            >
+          </div>
+        </div>
+
+        <div class="proyecto-contenido">
+          <div class="proyecto-info">
+            <div class="proyecto-tecnologias">
+              <i class="devicon-html5-plain colored"></i>
+
+              <i class="devicon-css3-plain colored"></i>
+
+              <i class="devicon-javascript-plain colored"></i>
+
+              <img src="img/pwa-svgrepo-com.svg" alt="Progressive Web App" />
+            </div>
+
+            <p>
+              Juego interactivo que permite controlar el desplazamiento de una
+              pelota mediante la inclinación del dispositivo, utilizando su
+              sensor de movimiento. También ofrece controles alternativos a
+              través de las flechas del teclado y la pantalla táctil,
+              proporcionando diferentes formas de jugar y superar los desafíos.
+            </p>
+          </div>
+
+          <div class="proyecto-demo">
+            <img
+              src="img/projects/tiltball_desktop_inicio.png"
+              alt="Captura principal"
+            />
+          </div>
+        </div>
+
+        <div class="proyecto-galeria">
+          <img
+            class="captura"
+            src="img/projects/tiltball_desktop_dark_lvl1.png"
+            alt="Captura 1"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/tiltball_tablet_white-theme.png"
+            alt="Captura 2"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/tiltball_phone_white_lvl3.png"
+            alt="Captura 3"
+          />
+        </div>
+      </article>
+
+      <!-- Proyecto 3 -->
+
+      <article class="proyecto">
+        <div class="proyecto-header">
+          <h3>Mi Diario de Viaje</h3>
+
+          <div class="proyecto-links">
+            <a href="#">GitHub</a>
+
+            <a
+              href="https://mi-diario-de-viaje.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Sitio web</a
+            >
+          </div>
+        </div>
+
+        <div class="proyecto-contenido">
+          <div class="proyecto-info">
+            <div class="proyecto-tecnologias">
+              <i class="devicon-html5-plain colored"></i>
+
+              <i class="devicon-css3-plain colored"></i>
+
+              <i class="devicon-javascript-plain colored"></i>
+
+              <img src="img/pwa-svgrepo-com.svg" alt="Progressive Web App" />
+            </div>
+
+            <p>
+              Aplicación diseñada para registrar y organizar lugares visitados o
+              de interés. Permite guardar ubicaciones, asignarles puntuaciones,
+              calcular la distancia en kilómetros desde la posición actual y
+              visualizar rutas hacia cada destino mediante mapas. Una
+              herramienta práctica para documentar experiencias y planificar
+              recorridos.
+            </p>
+          </div>
+
+          <div class="proyecto-demo">
+            <img
+              src="img/projects/diarioviaje_desktop_inicio.png"
+              alt="Captura principal"
+            />
+          </div>
+        </div>
+
+        <div class="proyecto-galeria">
+          <img
+            class="captura"
+            src="img/projects/diarioviaje_phone_inicio.png"
+            alt="Captura 1"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/diarioviaje_tablet_alta3.png"
+            alt="Captura 2"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/diarioviaje_tablet_vista.png"
+            alt="Captura 3"
+          />
+        </div>
+      </article>
+
+      <!-- Proyecto 4 -->
+
+      <article class="proyecto">
+        <div class="proyecto-header">
+          <h3>Mis Gastos</h3>
+
+          <div class="proyecto-links">
+            <a href="#">GitHub</a>
+
+            <a
+              href="https://taupe-torte-da5c38.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Sitio web</a
+            >
+          </div>
+        </div>
+
+        <div class="proyecto-contenido">
+          <div class="proyecto-info">
+            <div class="proyecto-tecnologias">
+              <i class="devicon-html5-plain colored"></i>
+
+              <i class="devicon-css3-plain colored"></i>
+
+              <i class="devicon-javascript-plain colored"></i>
+
+              <img src="img/pwa-svgrepo-com.svg" alt="Progressive Web App" />
+            </div>
+
+            <p>
+              Aplicación para el registro y seguimiento de gastos personales.
+              Permite ingresar montos, clasificarlos por categorías, incorporar
+              descripciones mediante captura de audio, registrar fechas y
+              adjuntar imágenes como respaldo. Cuenta con un historial de
+              movimientos y la posibilidad de generar y descargar informes en
+              formato PDF, facilitando el control y análisis de los gastos.
+            </p>
+          </div>
+
+          <div class="proyecto-demo">
+            <img
+              src="img/projects/gastos_phone_inicio.png"
+              alt="Captura principal"
+            />
+          </div>
+        </div>
+
+        <div class="proyecto-galeria">
+          <img
+            class="captura"
+            src="img/projects/gastos_phone_inicio_p2.png"
+            alt="Captura 1"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/gastos_tablet_test.png"
+            alt="Captura 2"
+          />
+
+          <img
+            class="captura"
+            src="img/projects/gastos_reporte_pdf.png"
+            alt="Reporte.pdf"
+          />
+        </div>
+      </article>
+    </section>
+
+    <!-- ==========================
+        SECCIÓN CONTACTO
+    ========================== -->
+    <section class="contacto" id="seccion5">
+      <div class="contacto-icono">
+        <i class="fa-regular fa-envelope"></i>
+      </div>
+
+      <div class="contacto-texto">
+        <h2>Contacto</h2>
+        <p>
+          ¿Te gustaría trabajar juntos o tenés alguna consulta?
+          <strong>¡Escribime!</strong>
+        </p>
+      </div>
+
+      <a 
+        class="boton-contacto" 
+        href="https://wa.me/5493877446069?text=Hola%2C%20vi%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20contactarte."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+        Enviar mensaje
+      </a>
+    </section>
+
+    <!-- Visor superpuesto para ampliar capturas de proyectos -->
+    <div
+      class="visor-imagen"
+      id="visorImagen"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Vista ampliada de imagen"
+      aria-hidden="true"
+    >
+      <button
+        class="visor-cerrar"
+        id="visorCerrar"
+        type="button"
+        aria-label="Cerrar vista ampliada"
+      >
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <figure class="visor-contenido">
+        <img id="visorImagenAmpliada" src="" alt="" />
+        <figcaption id="visorDescripcion"></figcaption>
+      </figure>
+    </div>
+
+    <!--JAVASCRIPT-->
+    <script src="js/script.js"></script>
+  </body>
+</html>
